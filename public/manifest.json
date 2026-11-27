@@ -1,0 +1,15 @@
+{
+  "short_name": "Serein",
+  "name": "Serein — Bien-être & chatbot IA",
+  "icons": [
+    {
+      "src": "USTS.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#98FF98",
+  "background_color": "#F5F5F5"
+}
